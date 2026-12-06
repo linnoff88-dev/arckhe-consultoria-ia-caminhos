@@ -7,4 +7,4 @@ Vídeo explicativo com avatar e voz do Nei (Explicavideos v2): o que são os cur
 - Assistir: https://linnoff88-dev.github.io/arckhe-consultoria-ia-caminhos/videos/
 - Área: https://linnoff88-dev.github.io/arckhe-consultoria-ia-caminhos/consultoria-ia/
 
-Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-consultoria-ia-caminhos).
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-consultoria-ia-caminhos/).
